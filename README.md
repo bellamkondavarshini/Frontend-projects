@@ -1,2 +1,1 @@
-# Frontend-projects
-this is are the few frontend projects
+budget tracker project
