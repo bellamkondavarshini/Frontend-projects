@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Budget Tracker</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app">
+    <h1>💰 Budget Tracker</h1>
+
+    <div class="summary">
+      <div class="summary-card balance">
+        <div class="s-label">Balance</div>
+        <div class="s-val" id="balance">$0.00</div>
+      </div>
+      <div class="summary-card income">
+        <div class="s-label">Income</div>
+        <div class="s-val green" id="totalIncome">$0.00</div>
+      </div>
+      <div class="summary-card expense">
+        <div class="s-label">Expenses</div>
+        <div class="s-val red" id="totalExpense">$0.00</div>
+      </div>
+    </div>
+
+    <div class="form-card">
+      <h2>Add Transaction</h2>
+      <div class="type-row">
+        <button class="type-btn active" data-type="income">+ Income</button>
+        <button class="type-btn" data-type="expense">− Expense</button>
+      </div>
+      <input type="text" id="desc" placeholder="Description">
+      <input type="number" id="amount" placeholder="Amount" min="0">
+      <select id="category">
+        <option value="Food">🍔 Food</option>
+        <option value="Transport">🚗 Transport</option>
+        <option value="Shopping">🛍️ Shopping</option>
+        <option value="Bills">💡 Bills</option>
+        <option value="Health">🏥 Health</option>
+        <option value="Salary">💼 Salary</option>
+        <option value="Other">📦 Other</option>
+      </select>
+      <button id="addBtn">Add Transaction</button>
+    </div>
+
+    <div class="transactions-card">
+      <div class="t-header">
+        <h2>Transactions</h2>
+        <button id="clearAllBtn">Clear All</button>
+      </div>
+      <div id="list"></div>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
